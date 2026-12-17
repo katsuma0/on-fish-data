@@ -1,0 +1,12 @@
+# raw + intermediate data are rebuilt by the pipeline (make extract / make transform)
+data/raw/
+data/processed/
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+*.hyper
+*.twbx
+.DS_Store
