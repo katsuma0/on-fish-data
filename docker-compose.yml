@@ -1,0 +1,20 @@
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    container_name: ontario-fish-finder-db
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-fish}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-fish}
+      POSTGRES_DB: ${POSTGRES_DB:-fishfinder}
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-fish} -d ${POSTGRES_DB:-fishfinder}"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+volumes:
+  pgdata:

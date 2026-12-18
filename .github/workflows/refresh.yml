@@ -1,0 +1,78 @@
+name: Refresh data
+
+# Rebuilds the warehouse from the live open-data sources and commits new exports.
+# Sources change at different rhythms: stocking and the eating guide yearly, regulations each
+# January, access points and ARA continuously - so a monthly run is enough.
+on:
+  schedule:
+    - cron: "17 9 2 * *"   # 09:17 UTC on the 2nd of every month
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    services:
+      postgres:
+        image: postgis/postgis:16-3.4
+        env:
+          POSTGRES_USER: fish
+          POSTGRES_PASSWORD: fish
+          POSTGRES_DB: fishfinder
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U fish -d fishfinder"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 20
+    env:
+      DATABASE_URL: postgresql+psycopg2://fish:fish@localhost:5432/fishfinder
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Extract
+        run: make extract
+
+      - name: Transform and load
+        run: make load
+
+      - name: Export
+        run: make export
+
+      - name: Data quality report
+        run: make quality
+
+      - name: Web map data
+        run: make map
+
+      - name: Test (transforms, row counts, exports)
+        run: make test
+
+      - name: Commit refreshed exports
+        run: |
+          # manifest.json and the report carry a timestamp, so only commit when the data changed
+          if git diff --quiet -- 'exports/*.csv'; then
+            echo "No data changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add exports docs/data_quality.md docs/map/data
+          git commit -m "Refresh exports $(date -u +%Y-%m-%d)"
+          git push

@@ -1,0 +1,434 @@
+fmz_id,species_name,regulation_label,season_text,season_open_md,season_close_md,is_open_all_year,is_closed_all_year,sport_limit,conservation_limit,limit_text
+1,Brook Trout,Brook Trout,Jan. 1 - Sept. 30,01-01,09-30,f,f,5,2,"C - 2, not more than 1 greater than 40 cm (15.7 in.) | S - 5, not more than 1 greater than 40 cm (15.7 in.)"
+1,Lake Sturgeon,Lake Sturgeon,Jan. 1 - Apr. 30 & July 1 - Dec. 31,,,f,f,0,0,C - 0 | S - 0
+1,Lake Trout,Lake Trout,Open all year,01-01,12-31,t,f,3,1,C - 1 | S - 3
+1,Lake Whitefish,Lake Whitefish,Open all year,01-01,12-31,t,f,12,6,C - 6 | S - 12
+1,Northern Pike,Northern Pike,Open all year,01-01,12-31,t,f,6,2,"C - 2, not more than 1 greater than 61 cm (24 in.), none greater than 86 cm (33.9 in.) | S - 6, not more than 2 greater than 61 cm (24 in.), of which not more than 1 is greater than 86 cm (33.9 in.)"
+1,Sauger,Walleye and Sauger or any combination,Open all year,01-01,12-31,t,f,4,2,"C - 2, not more than 1 greater than 46 cm (18.1 in.) | S - 4, not more than 1 greater than 46 cm (18.1 in.)"
+1,Walleye,Walleye and Sauger or any combination,Open all year,01-01,12-31,t,f,4,2,"C - 2, not more than 1 greater than 46 cm (18.1 in.) | S - 4, not more than 1 greater than 46 cm (18.1 in.)"
+1,Yellow Perch,Yellow Perch,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+2,Bluegill,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+2,Brook Trout,Brook Trout,Jan. 1 - Labour Day,,,f,f,5,2,"C - 2, not more than 1 greater than 30 cm (11.8 in.) | S - 5, not more than 1 greater than 30 cm (11.8 in.)"
+2,Brown Trout,Brown Trout,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+2,Green Sunfish,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+2,Lake Sturgeon,Lake Sturgeon,Jan. 1 - Apr. 30 & July 1 - Dec. 31,,,f,f,0,0,C - 0 | S - 0
+2,Lake Trout,Lake Trout,Jan. 1 - Sept. 30,01-01,09-30,f,f,2,1,"C - 1, any size | S - 2, not more than 1 greater than 56 cm (22 in.) from Sept. 1 - Sept. 30; no size limit rest of year"
+2,Lake Whitefish,Lake Whitefish,Open all year,01-01,12-31,t,f,12,6,C - 6 | S - 12
+2,Largemouth Bass,Largemouth and Smallmouth Bass or any combination,Open all year,01-01,12-31,t,f,4,2,"C - 1, must be less than 35 cm (13.8 in.) from Jan. 1 - June 30 & Dec. 1 - Dec. 31 | C - 2, no size limit from July 1 - Nov. 30 | S - 2, must be less than 35 cm (13.8 in.) from Jan. 1 - June 30 & Dec. 1 - Dec. 31 | S - 4, no size limit from July 1 - Nov. 30"
+2,Muskellunge,Muskellunge,3rd Sat. in June - Dec. 15,,,f,f,1,0,"C - 0 | S - 1, must be greater than 91 cm (36 in.)"
+2,Northern Pike,Northern Pike,Open all year,01-01,12-31,t,f,4,2,"C - 2, none between 70 - 90 cm (27.6 - 35.4 in.), not more than 1 greater than 90 cm (35.4 in.) | S - 4, none between 70 - 90 cm (27.6 - 35.4 in.), not more than 1 greater than 90 cm (35.4 in.)"
+2,Northern Sunfish,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+2,Pumpkinseed,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+2,Rainbow Trout,Rainbow Trout,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+2,Sauger,Walleye and Sauger or any combination,Jan. 1 - Apr. 14 & 3rd Sat. in May - Dec. 31,,,f,f,4,2,"C - 2, not more than 1 greater than 46 cm (18.1 in.) | S - 4, not more than 1 greater than 46 cm (18.1 in.)"
+2,Smallmouth Bass,Largemouth and Smallmouth Bass or any combination,Open all year,01-01,12-31,t,f,4,2,"C - 1, must be less than 35 cm (13.8 in.) from Jan. 1 - June 30 & Dec. 1 - Dec. 31 | C - 2, no size limit from July 1 - Nov. 30 | S - 2, must be less than 35 cm (13.8 in.) from Jan. 1 - June 30 & Dec. 1 - Dec. 31 | S - 4, no size limit from July 1 - Nov. 30"
+2,Splake,Splake,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+2,Walleye,Walleye and Sauger or any combination,Jan. 1 - Apr. 14 & 3rd Sat. in May - Dec. 31,,,f,f,4,2,"C - 2, not more than 1 greater than 46 cm (18.1 in.) | S - 4, not more than 1 greater than 46 cm (18.1 in.)"
+2,Yellow Perch,Yellow Perch,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+3,Bluegill,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+3,Brook Trout,Brook Trout,Jan. 1 - Sept. 15,01-01,09-15,f,f,5,2,C - 2 | S - 5
+3,Green Sunfish,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+3,Lake Sturgeon,Lake Sturgeon,Jan. 1 - Apr. 15 & July 1 - Dec. 31,,,f,f,0,0,C - 0 | S - 0
+3,Lake Trout,Lake Trout,Jan. 1 - Sept. 30,01-01,09-30,f,f,3,1,C - 1 | S - 3
+3,Lake Whitefish,Lake Whitefish,Open all year,01-01,12-31,t,f,12,6,C - 6 | S - 12
+3,Largemouth Bass,Largemouth and Smallmouth Bass or any combination,Open all year,01-01,12-31,t,f,6,2,C - 2 | S - 6
+3,Northern Pike,Northern Pike,Open all year,01-01,12-31,t,f,6,2,"C - 2, not more than 1 greater than 61 cm (24 in.), none greater than 86 cm (33.9 in.) | S - 6, not more than 2 greater than 61 cm (24 in.), of which not more than 1 is greater than 86 cm (33.9 in.)"
+3,Northern Sunfish,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+3,Pumpkinseed,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+3,Sauger,Walleye and Sauger or any combination,Jan. 1 - Apr. 14 & 3rd Sat. in May - Dec. 31,,,f,f,4,2,"C - 2, not more than 1 greater than 46 cm (18.1 in.) | S - 4, not more than 1 greater than 46 cm (18.1 in.)"
+3,Smallmouth Bass,Largemouth and Smallmouth Bass or any combination,Open all year,01-01,12-31,t,f,6,2,C - 2 | S - 6
+3,Splake,Splake,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+3,Walleye,Walleye and Sauger or any combination,Jan. 1 - Apr. 14 & 3rd Sat. in May - Dec. 31,,,f,f,4,2,"C - 2, not more than 1 greater than 46 cm (18.1 in.) | S - 4, not more than 1 greater than 46 cm (18.1 in.)"
+3,Yellow Perch,Yellow Perch,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+4,Black Crappie,Crappie,Open all year,01-01,12-31,t,f,15,10,C - 10 | S - 15
+4,Bluegill,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+4,Brook Trout,Brook Trout,Jan. 1 - Labour Day,,,f,f,5,2,"C - 2, not more than 1 greater than 30 cm (11.8 in.) | S - 5, not more than 1 greater than 30 cm (11.8 in.)"
+4,Green Sunfish,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+4,Lake Sturgeon,Lake Sturgeon,Closed all year,,,f,t,,,
+4,Lake Trout,Lake Trout,Jan. 1 - Sept. 30,01-01,09-30,f,f,2,1,"C - 1, no size limit | S - 2; not more than 1 greater than 56 cm (22 in.)"
+4,Lake Whitefish,Lake Whitefish,Open all year,01-01,12-31,t,f,12,6,C - 6 | S - 12
+4,Largemouth Bass,Largemouth and Smallmouth Bass or any combination,Open all year,01-01,12-31,t,f,4,2,"C - 1, must be less than 35 cm (13.8 in.) from Jan. 1 - June 30 & Dec. 1 - Dec. 31 | C - 2, no size limit from July 1 - Nov. 30 | S - 2, must be less than 35 cm (13.8 in.) from Jan. 1 - June 30 & Dec. 1 - Dec. 31 | S - 4, no size limit from July 1 - Nov. 30"
+4,Muskellunge,Muskellunge,3rd Sat. in June - Dec. 15,,,f,f,1,0,"C - 0 | S - 1, must be greater than 102 cm (40 in.)"
+4,Northern Pike,Northern Pike,Open all year,01-01,12-31,t,f,4,2,"C - 2, none between 70 - 90 cm (27.6 - 35.4 in.), not more than 1 greater than 90 cm (35.4 in.) | S - 4, none between 70 - 90 cm (27.6 - 35.4 in.), not more than 1 greater than 90 cm (35.4 in.)"
+4,Northern Sunfish,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+4,Pumpkinseed,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+4,Rainbow Trout,Rainbow Trout,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+4,Sauger,Walleye and Sauger or any combination,Jan. 1 - Apr. 14 & 3rd Sat. in May - Dec. 31,,,f,f,4,2,"C - 2, not more than 1 greater than 46 cm (18.1 in.) | S - 4, not more than 1 greater than 46 cm (18.1 in.)"
+4,Smallmouth Bass,Largemouth and Smallmouth Bass or any combination,Open all year,01-01,12-31,t,f,4,2,"C - 1, must be less than 35 cm (13.8 in.) from Jan. 1 - June 30 & Dec. 1 - Dec. 31 | C - 2, no size limit from July 1 - Nov. 30 | S - 2, must be less than 35 cm (13.8 in.) from Jan. 1 - June 30 & Dec. 1 - Dec. 31 | S - 4, no size limit from July 1 - Nov. 30"
+4,Splake,Splake,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+4,Walleye,Walleye and Sauger or any combination,Jan. 1 - Apr. 14 & 3rd Sat. in May - Dec. 31,,,f,f,4,2,"C - 2, not more than 1 greater than 46 cm (18.1 in.) | S - 4, not more than 1 greater than 46 cm (18.1 in.)"
+4,White Crappie,Crappie,Open all year,01-01,12-31,t,f,15,10,C - 10 | S - 15
+4,Yellow Perch,Yellow Perch,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+5,Black Crappie,Crappie,Open all year,01-01,12-31,t,f,10,5,C - 5 | S - 10
+5,Bluegill,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+5,Brook Trout,Brook Trout,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+5,Brown Trout,Brown Trout,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+5,Green Sunfish,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+5,Lake Sturgeon,Lake Sturgeon,Closed all year,,,f,t,,,
+5,Lake Trout,Lake Trout,Jan. 1 - Sept. 30,01-01,09-30,f,f,2,1,"C - 1, no size limit | S - 2, not more than 1 greater than 56 cm (22 in.) from Sept. 1 - Sept. 30"
+5,Lake Whitefish,Lake Whitefish,Open all year,01-01,12-31,t,f,12,6,C - 6 | S - 12
+5,Largemouth Bass,Largemouth and Smallmouth Bass or any combination,Open all year,01-01,12-31,t,f,4,2,C - 2; Must be less than 35 cm (13.8 in.) from Jan. 1 - June 30 | S - 4; Must be less than 35 cm (13.8 in.) from Jan. 1 - June 30
+5,Muskellunge,Muskellunge,3rd Sat. in June - Dec. 15,,,f,f,1,0,"C - 0 | S - 1, must be greater than 102 cm (40 in.)"
+5,Northern Pike,Northern Pike,Open all year,01-01,12-31,t,f,4,2,C - 2; none greater than 75 cm (29.5 in.) | S - 4; none greater than 75 cm (29.5 in.)
+5,Northern Sunfish,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+5,Pumpkinseed,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+5,Rainbow Trout,Rainbow Trout,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+5,Sauger,Walleye and Sauger or any combination,Jan. 1 - Apr. 14 & 3rd Sat. in May - Dec. 31,,,f,f,4,2,"C - 2, not more than 1 greater than 46 cm (18.1 in.) | S - 4, not more than 1 greater than 46 cm (18.1 in.)"
+5,Smallmouth Bass,Largemouth and Smallmouth Bass or any combination,Open all year,01-01,12-31,t,f,4,2,C - 2; Must be less than 35 cm (13.8 in.) from Jan. 1 - June 30 | S - 4; Must be less than 35 cm (13.8 in.) from Jan. 1 - June 30
+5,Splake,Splake,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+5,Walleye,Walleye and Sauger or any combination,Jan. 1 - Apr. 14 & 3rd Sat. in May - Dec. 31,,,f,f,4,2,"C - 2, not more than 1 greater than 46 cm (18.1 in.) | S - 4, not more than 1 greater than 46 cm (18.1 in.)"
+5,White Crappie,Crappie,Open all year,01-01,12-31,t,f,10,5,C - 5 | S - 10
+5,Yellow Perch,Yellow Perch,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+6,Atlantic Salmon,Atlantic Salmon,Open all year,01-01,12-31,t,f,1,0,C - 0 | S - 1
+6,Black Crappie,Crappie,Open all year,01-01,12-31,t,f,15,10,C - 10 | S - 15
+6,Bluegill,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+6,Brook Trout,Brook Trout,4th Sat. in Apr. - Labour Day,,,f,f,5,2,"C - 2, not more than 1 greater than 30 cm (11.8 in.) | S - 5, not more than 1 greater than 30 cm (11.8 in.)"
+6,Brown Trout,Brown Trout,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+6,Channel Catfish,Channel Catfish,Open all year,01-01,12-31,t,f,12,6,C - 6 | S - 12
+6,Chinook Salmon,Pacific Salmon,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+6,Coho Salmon,Pacific Salmon,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+6,Green Sunfish,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+6,Lake Sturgeon,Lake Sturgeon,Closed all year,,,f,t,,,
+6,Lake Trout,Lake Trout,Jan. 1 - Sept. 30,01-01,09-30,f,f,2,1,"C - 1, no size limit | S - 2, not more than 1 greater than 56 cm (22 in.) from Sept. 1 - Sept. 30; no size limit rest of year"
+6,Lake Whitefish,Lake Whitefish,Open all year,01-01,12-31,t,f,12,6,C - 6 | S - 12
+6,Largemouth Bass,Largemouth and Smallmouth Bass or any combination,Open all year,01-01,12-31,t,f,4,2,C - 2 | S - 4
+6,Muskellunge,Muskellunge,3rd Sat. in June - Dec. 15,,,f,f,1,0,"C - 0 | S - 1, must be greater than 91 cm (36 in.)"
+6,Northern Pike,Northern Pike,Open all year,01-01,12-31,t,f,4,2,"C - 2, not more than 1 greater than or equal to 70 cm (27.6 in.) | S - 4, not more than 1 greater than or equal to 70 cm (27.6 in.)"
+6,Northern Sunfish,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+6,Pink Salmon,Pacific Salmon,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+6,Pumpkinseed,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+6,Rainbow Trout,Rainbow Trout,Open all year,01-01,12-31,t,f,1,0,C - 0 | S - 1
+6,Sauger,Walleye and Sauger or any combination,Jan. 1 - Apr. 14 & 3rd Sat. in May - Dec. 31,,,f,f,4,2,"C - 2, not more than 1 greater than 46 cm (18.1 in.) | S - 4, not more than 1 greater than 46 cm (18.1 in.)"
+6,Smallmouth Bass,Largemouth and Smallmouth Bass or any combination,Open all year,01-01,12-31,t,f,4,2,C - 2 | S - 4
+6,Splake,Splake,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+6,Walleye,Walleye and Sauger or any combination,Jan. 1 - Apr. 14 & 3rd Sat. in May - Dec. 31,,,f,f,4,2,"C - 2, not more than 1 greater than 46 cm (18.1 in.) | S - 4, not more than 1 greater than 46 cm (18.1 in.)"
+6,White Crappie,Crappie,Open all year,01-01,12-31,t,f,15,10,C - 10 | S - 15
+6,Yellow Perch,Yellow Perch,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+7,Atlantic Salmon,Atlantic Salmon,Open all year,01-01,12-31,t,f,1,0,C - 0 | S - 1
+7,Bluegill,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+7,Brook Trout,Brook Trout,Jan. 1 - Labour Day,,,f,f,5,2,"C - 2, not more than 1 greater than 30 cm (11.8 in.), none greater than 40 cm (15.7 in.) | S - 5, not more than 2 greater than 30 cm (11.8 in.), of which not more than 1 is greater than 40 cm (15.7 in.)"
+7,Brown Trout,Brown Trout,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+7,Chinook Salmon,Pacific Salmon,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+7,Coho Salmon,Pacific Salmon,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+7,Green Sunfish,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+7,Lake Sturgeon,Lake Sturgeon,Closed all year,,,f,t,,,
+7,Lake Trout,Lake Trout,Jan. 1 - Sept. 30,01-01,09-30,f,f,2,1,C - 1 | S - 2
+7,Lake Whitefish,Lake Whitefish,Open all year,01-01,12-31,t,f,25,12,C - 12 | S - 25
+7,Largemouth Bass,Largemouth and Smallmouth Bass or any combination,Open all year,01-01,12-31,t,f,6,2,C - 2 | S - 6
+7,Northern Pike,Northern Pike,Open all year,01-01,12-31,t,f,6,2,"C - 2, not more than 1 greater than 61 cm (24 in.), none greater than 86 cm (33.9 in.) | S - 6, not more than 2 greater than 61 cm (24 in.), of which not more than 1 is greater than 86 cm (33.9 in.)"
+7,Northern Sunfish,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+7,Pink Salmon,Pacific Salmon,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+7,Pumpkinseed,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+7,Rainbow Trout,Rainbow Trout,Open all year,01-01,12-31,t,f,1,0,C - 0 | S - 1
+7,Sauger,Walleye and Sauger or any combination,Jan. 1 - Apr. 14 & 3rd Sat. in May - Dec. 31,,,f,f,4,2,"C - 2, not more than 1 greater than 46 cm (18.1 in.) | S - 4, not more than 1 greater than 46 cm (18.1 in.)"
+7,Smallmouth Bass,Largemouth and Smallmouth Bass or any combination,Open all year,01-01,12-31,t,f,6,2,C - 2 | S - 6
+7,Splake,Splake,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+7,Walleye,Walleye and Sauger or any combination,Jan. 1 - Apr. 14 & 3rd Sat. in May - Dec. 31,,,f,f,4,2,"C - 2, not more than 1 greater than 46 cm (18.1 in.) | S - 4, not more than 1 greater than 46 cm (18.1 in.)"
+7,Yellow Perch,Yellow Perch,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+8,Bluegill,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+8,Brook Trout,Brook Trout,Jan. 1 - Sept. 15,01-01,09-15,f,f,5,2,C - 2 | S - 5
+8,Green Sunfish,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+8,Lake Sturgeon,Lake Sturgeon,Jan. 1 - Apr. 30 & July 1 - Dec. 31,,,f,f,0,0,C - 0 | S - 0
+8,Lake Trout,Lake Trout,Feb. 15 - Mar. 15 & 3rd Sat. in May - Sept. 30,,,f,f,3,1,C - 1 | S - 3
+8,Lake Whitefish,Lake Whitefish,Open all year,01-01,12-31,t,f,25,12,C - 12 | S - 25
+8,Largemouth Bass,Largemouth and Smallmouth Bass or any combination,Open all year,01-01,12-31,t,f,6,2,C - 2 | S - 6
+8,Northern Pike,Northern Pike,Open all year,01-01,12-31,t,f,6,2,"C - 2, not more than 1 greater than 61 cm (24 in.), none greater than 86 cm (33.9 in.) | S - 6, not more than 2 greater than 61 cm (24 in.), of which not more than 1 is greater than 86 cm (33.9 in.)"
+8,Northern Sunfish,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+8,Pumpkinseed,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+8,Rainbow Trout,Rainbow Trout,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+8,Sauger,Walleye and Sauger or any combination,Jan. 1 - Apr. 14 & 3rd Sat. in May - Dec. 31,,,f,f,4,2,"C - 2, not more than 1 greater than 46 cm (18.1 in.) | S - 4, not more than 1 greater than 46 cm (18.1 in.)"
+8,Smallmouth Bass,Largemouth and Smallmouth Bass or any combination,Open all year,01-01,12-31,t,f,6,2,C - 2 | S - 6
+8,Splake,Splake,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+8,Walleye,Walleye and Sauger or any combination,Jan. 1 - Apr. 14 & 3rd Sat. in May - Dec. 31,,,f,f,4,2,"C - 2, not more than 1 greater than 46 cm (18.1 in.) | S - 4, not more than 1 greater than 46 cm (18.1 in.)"
+8,Yellow Perch,Yellow Perch,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+9,Atlantic Salmon,Atlantic Salmon,Open all year,01-01,12-31,t,f,1,0,C - 0 | S - 1
+9,Black Crappie,Crappie,Open all year,01-01,12-31,t,f,30,10,C - 10 | S - 30
+9,Bluegill,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+9,Brook Trout,Brook Trout,4th Sat. in Apr. - Labour Day,,,f,f,1,0,"C - 0 | S - 1, must be greater than 56cm (22 in.)"
+9,Brown Trout,Brown Trout,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+9,Channel Catfish,Channel Catfish,Open all year,01-01,12-31,t,f,12,6,C - 6 | S - 12
+9,Chinook Salmon,Pacific Salmon,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+9,Coho Salmon,Pacific Salmon,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+9,Green Sunfish,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+9,Lake Sturgeon,Lake Sturgeon,Closed all year,,,f,t,,,
+9,Lake Trout,Lake Trout,Jan. 1 - Sept. 30,01-01,09-30,f,f,3,1,C - 1 | S - 3
+9,Lake Whitefish,Lake Whitefish,Open all year,01-01,12-31,t,f,12,6,C - 6 | S - 12
+9,Largemouth Bass,Largemouth and Smallmouth Bass or any combination,Open all year,01-01,12-31,t,f,6,2,C - 2 | S - 6
+9,Muskellunge,Muskellunge,3rd Sat. in June - Dec. 15,,,f,f,1,0,C-0 | S-1; must be greater than 137 cm
+9,Northern Pike,Northern Pike,Open all year,01-01,12-31,t,f,4,2,"C - 2, none between 70 - 90 cm (27.6 - 35.4 in.), not more than 1 greater than 90 cm (35.4 in.) | S - 4, none between 70 - 90 cm (27.6 - 35.4 in.), not more than 1 greater than 90 cm (35.4 in.)"
+9,Northern Sunfish,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+9,Pink Salmon,Pacific Salmon,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+9,Pumpkinseed,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+9,Rainbow Trout,Rainbow Trout,Open all year,01-01,12-31,t,f,1,0,C - 0 | S - 1
+9,Sauger,Walleye and Sauger or any combination,Jan. 1 - Apr. 14 & 3rd Sat. in May - Dec. 31,,,f,f,2,1,C - 1 | S - 2
+9,Smallmouth Bass,Largemouth and Smallmouth Bass or any combination,Open all year,01-01,12-31,t,f,6,2,C - 2 | S - 6
+9,Splake,Splake,Jan. 1 - Sept. 30,01-01,09-30,f,f,3,1,C - 1 | S - 3
+9,Walleye,Walleye and Sauger or any combination,Jan. 1 - Apr. 14 & 3rd Sat. in May - Dec. 31,,,f,f,2,1,C - 1 | S - 2
+9,White Crappie,Crappie,Open all year,01-01,12-31,t,f,30,10,C - 10 | S - 30
+9,Yellow Perch,Yellow Perch,Open all year,01-01,12-31,t,f,25,12,C - 12 | S - 25
+10,Atlantic Salmon,Atlantic Salmon,Jan. 1 - Sept. 30,01-01,09-30,f,f,1,0,C - 0 | S - 1
+10,Black Crappie,Crappie,Open all year,01-01,12-31,t,f,30,10,C - 10 | S - 30
+10,Bluegill,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+10,Brook Trout,Brook Trout,Jan. 1 - Sept. 30,01-01,09-30,f,f,5,2,C - 2 | S - 5
+10,Brown Trout,Brown Trout,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+10,Channel Catfish,Channel Catfish,Open all year,01-01,12-31,t,f,12,6,C - 6 | S - 12
+10,Chinook Salmon,Pacific Salmon,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+10,Coho Salmon,Pacific Salmon,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+10,Green Sunfish,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+10,Lake Sturgeon,Lake Sturgeon,Closed all year,,,f,t,,,
+10,Lake Trout,Lake Trout,Jan. 1 - Labour Day,,,f,f,2,1,"C - 1 | S - 2, not more than 1 greater than 40 cm (15.7 in.)"
+10,Lake Whitefish,Lake Whitefish,Open all year,01-01,12-31,t,f,12,6,C - 6 | S - 12
+10,Largemouth Bass,Largemouth and Smallmouth Bass or any combination,3rd Saturday in June - November 30,,,f,f,6,3,C - 3 | S - 6
+10,Muskellunge,Muskellunge,3rd Sat. in June - Dec. 15,,,f,f,1,0,"C - 0 | S - 1, must be greater than 122 cm (48 in.)"
+10,Northern Pike,Northern Pike,Open all year,01-01,12-31,t,f,6,2,"C-2; none greater than 61 cm | S-6; not more than 1 greater than 61 cm, none greater than 86 cm"
+10,Northern Sunfish,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+10,Pink Salmon,Pacific Salmon,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+10,Pumpkinseed,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+10,Rainbow Trout,Rainbow Trout,Open all year,01-01,12-31,t,f,2,1,C - 1 | S - 2
+10,Sauger,Walleye and Sauger or any combination,January 1 to the third Sunday in March and third Saturday in May to December 31,,,f,f,4,2,"C - 2, none greater than 46 cm | S - 4, none greater than 46 cm"
+10,Smallmouth Bass,Largemouth and Smallmouth Bass or any combination,3rd Saturday in June - November 30,,,f,f,6,3,C - 3 | S - 6
+10,Splake,Splake,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+10,Walleye,Walleye and Sauger or any combination,January 1 to the third Sunday in March and third Saturday in May to December 31,,,f,f,4,2,"C - 2, none greater than 46 cm | S - 4, none greater than 46 cm"
+10,White Crappie,Crappie,Open all year,01-01,12-31,t,f,30,10,C - 10 | S - 30
+10,Yellow Perch,Yellow Perch,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+11,Atlantic Salmon,Atlantic Salmon,Closed all year,,,f,t,,,
+11,Black Crappie,Crappie,Open all year,01-01,12-31,t,f,30,10,C - 10 | S - 30
+11,Bluegill,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+11,Brook Trout,Brook Trout,Feb. 15 - Sept. 30,02-15,09-30,f,f,5,2,"C - 2, none greater than 31 cm (12.2 in.) | S - 5, not more than 1 greater than 31 cm (12.2 in.)"
+11,Brown Trout,Brown Trout,4th Sat. in Apr. - Sept. 30,,,f,f,5,2,C - 2 | S - 5
+11,Channel Catfish,Channel Catfish,Open all year,01-01,12-31,t,f,12,6,C - 6 | S - 12
+11,Chinook Salmon,Pacific Salmon,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+11,Coho Salmon,Pacific Salmon,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+11,Green Sunfish,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+11,Lake Sturgeon,Lake Sturgeon,Closed all year,,,f,t,,,
+11,Lake Trout,Lake Trout,February 15 to third Sunday in March and third Saturday in May to Labour Day,,,f,f,2,1,C - 1 | S-2; not more than 1 greater than 40 cm
+11,Lake Whitefish,Lake Whitefish,Open all year,01-01,12-31,t,f,12,6,C - 6 | S - 12
+11,Largemouth Bass,Largemouth and Smallmouth Bass or any combination,January 1 to third Sunday in March and third Saturday in May to December 31,,,f,f,6,2,C - 2 | S - 6
+11,Muskellunge,Muskellunge,3rd Sat. in June - Dec. 15,,,f,f,1,0,"C - 0 | S - 1, must be greater than 122 cm (48 in.)"
+11,Northern Pike,Northern Pike,Jan. 1 - 3rd Sun. in Mar. & 3rd Sat. in May - Dec. 31,,,f,f,6,2,"C - 2, not more than 1 greater than 61 cm (24 in.), none greater than 86 cm (33.9 in.) | S - 6, not more than 2 greater than 61 cm (24 in.), of which not more than 1 is greater than 86 cm (33.9 in.)"
+11,Northern Sunfish,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+11,Pink Salmon,Pacific Salmon,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+11,Pumpkinseed,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+11,Rainbow Trout,Rainbow Trout,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+11,Sauger,Walleye and Sauger or any combination,Jan. 1 - 3rd Sun. in Mar. & 3rd Sat. in May - Dec. 31,,,f,f,4,2,"C - 2, none between 43 - 60 cm (16.9 - 23.6 in.), not more than 1 greater than 60 cm (23.6 in.) | S - 4, none between 43 - 60 cm (16.9 - 23.6 in.), not more than 1 greater than 60 cm (23.6 in.)"
+11,Smallmouth Bass,Largemouth and Smallmouth Bass or any combination,January 1 to third Sunday in March and third Saturday in May to December 31,,,f,f,6,2,C - 2 | S - 6
+11,Splake,Splake,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+11,Walleye,Walleye and Sauger or any combination,Jan. 1 - 3rd Sun. in Mar. & 3rd Sat. in May - Dec. 31,,,f,f,4,2,"C - 2, none between 43 - 60 cm (16.9 - 23.6 in.), not more than 1 greater than 60 cm (23.6 in.) | S - 4, none between 43 - 60 cm (16.9 - 23.6 in.), not more than 1 greater than 60 cm (23.6 in.)"
+11,White Crappie,Crappie,Open all year,01-01,12-31,t,f,30,10,C - 10 | S - 30
+11,Yellow Perch,Yellow Perch,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+12,Atlantic Salmon,Atlantic Salmon,Fri. before 4th Sat. in Apr. - Sept. 30,,,f,f,1,0,C - 0 | S - 1
+12,Black Crappie,Crappie,Open all year,01-01,12-31,t,f,30,10,C - 10 | S - 30
+12,Bluegill,Sunfish,Open all year,01-01,12-31,t,f,,,No limit
+12,Brook Trout,Brook Trout,Fri. before 4th Sat. in Apr. - Sept. 30,,,f,f,5,2,C - 2 | S - 5
+12,Brown Trout,Brown Trout,Fri. before 4th Sat. in Apr. - Sept. 30,,,f,f,5,2,C - 2 | S - 5
+12,Channel Catfish,Channel Catfish,Open all year,01-01,12-31,t,f,12,6,C - 6 | S - 12
+12,Green Sunfish,Sunfish,Open all year,01-01,12-31,t,f,,,No limit
+12,Lake Sturgeon,Lake Sturgeon,Closed all year,,,f,t,,,
+12,Lake Trout,Lake Trout,Fri. before 4th Sat. in Apr. - Sept. 30,,,f,f,2,1,C - 1; must be greater than 45 cm | S - 2; must be greater than 45 cm
+12,Lake Whitefish,Lake Whitefish,Open all year,01-01,12-31,t,f,12,6,C - 6 | S - 12
+12,Largemouth Bass,Largemouth and Smallmouth Bass or any combination,Fri. before 4th Sat. in June - Nov. 30,,,f,f,6,2,C - 2 | S - 6
+12,Muskellunge,Muskellunge,Fri. before 3rd Sat. in June - Dec. 15,,,f,f,1,0,"C - 0 | S - 1, must be greater than 137 cm (54 in.)"
+12,Northern Pike,Northern Pike,Jan. 1 - Mar. 31 & Fri. before 3rd Sat. in May - Dec. 31,,,f,f,6,2,C - 2 | S - 6
+12,Northern Sunfish,Sunfish,Open all year,01-01,12-31,t,f,,,No limit
+12,Pumpkinseed,Sunfish,Open all year,01-01,12-31,t,f,,,No limit
+12,Rainbow Trout,Rainbow Trout,Fri. before 4th Sat. in Apr. - Sept. 30,,,f,f,5,2,C - 2 | S - 5
+12,Sauger,Walleye and Sauger or any combination,Jan. 1 - Mar. 31 & Fri. before 3rd Sat. in May - Dec. 31,,,f,f,5,2,"C - 2, must be less than 40 cm (15.7 in.) from Mar. 1 - June 15 | S - 5, must be less than 40 cm (15.7 in.) from Mar. 1 - June 15"
+12,Smallmouth Bass,Largemouth and Smallmouth Bass or any combination,Fri. before 4th Sat. in June - Nov. 30,,,f,f,6,2,C - 2 | S - 6
+12,Splake,Splake,Fri. before 4th Sat. in Apr. - Sept. 30,,,f,f,2,1,C - 1; must be greater than 45 cm | S - 2; must be greater than 45 cm
+12,Walleye,Walleye and Sauger or any combination,Jan. 1 - Mar. 31 & Fri. before 3rd Sat. in May - Dec. 31,,,f,f,5,2,"C - 2, must be less than 40 cm (15.7 in.) from Mar. 1 - June 15 | S - 5, must be less than 40 cm (15.7 in.) from Mar. 1 - June 15"
+12,White Crappie,Crappie,Open all year,01-01,12-31,t,f,30,10,C - 10 | S - 30
+12,Yellow Perch,Yellow Perch,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+13,Atlantic Salmon,Atlantic Salmon,Open all year,01-01,12-31,t,f,1,0,C - 0 | S - 1
+13,Black Crappie,Crappie,Open all year,01-01,12-31,t,f,30,10,C - 10 | S - 30
+13,Bluegill,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+13,Brown Trout,Brown Trout,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+13,Channel Catfish,Channel Catfish,Open all year,01-01,12-31,t,f,12,6,C - 6 | S - 12
+13,Chinook Salmon,Pacific Salmon,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+13,Coho Salmon,Pacific Salmon,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+13,Green Sunfish,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+13,Lake Sturgeon,Lake Sturgeon,Closed all year,,,f,t,,,
+13,Lake Trout,Lake Trout,Jan. 1 - Sept. 30 & Dec. 1 - Dec. 31,,,f,f,2,1,C - 1 | S - 2
+13,Lake Whitefish,Lake Whitefish,Open all year,01-01,12-31,t,f,12,6,C - 6 | S - 12
+13,Largemouth Bass,Largemouth and Smallmouth Bass or any combination,4th Sat. in June - Nov. 30,,,f,f,6,2,C - 2 | S - 6
+13,Muskellunge,Muskellunge,3rd Sat. in June - Dec. 15,,,f,f,1,0,"C - 0 | S - 1, must be greater than 102 cm (40 in.)"
+13,Northern Pike,Northern Pike,Open all year,01-01,12-31,t,f,4,2,C - 2 | S - 4
+13,Northern Sunfish,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+13,Pink Salmon,Pacific Salmon,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+13,Pumpkinseed,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+13,Rainbow Trout,Rainbow Trout,Open all year,01-01,12-31,t,f,2,1,C - 1 | S - 2
+13,Sauger,Walleye and Sauger or any combination,Open all year,01-01,12-31,t,f,6,2,C - 2 | S - 6
+13,Smallmouth Bass,Largemouth and Smallmouth Bass or any combination,4th Sat. in June - Nov. 30,,,f,f,6,2,C - 2 | S - 6
+13,Walleye,Walleye and Sauger or any combination,Open all year,01-01,12-31,t,f,6,2,C - 2 | S - 6
+13,White Crappie,Crappie,Open all year,01-01,12-31,t,f,30,10,C - 10 | S - 30
+13,Yellow Perch,Yellow Perch,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+14,Atlantic Salmon,Atlantic Salmon,Open all year,01-01,12-31,t,f,1,0,C - 0 | S - 1
+14,Black Crappie,Crappie,Open all year,01-01,12-31,t,f,30,10,C - 10 | S - 30
+14,Bluegill,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+14,Brown Trout,Brown Trout,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+14,Channel Catfish,Channel Catfish,Open all year,01-01,12-31,t,f,12,6,C - 6 | S - 12
+14,Chinook Salmon,Pacific Salmon,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+14,Cisco,Lake Herring (Cisco),Open all year,01-01,12-31,t,f,25,12,C - 12 | S - 25
+14,Coho Salmon,Pacific Salmon,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+14,Green Sunfish,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+14,Lake Sturgeon,Lake Sturgeon,Closed all year,,,f,t,,,
+14,Lake Trout,Lake Trout,Jan. 1 - Sept. 30 & Dec. 1 - Dec. 31,,,f,f,2,1,C - 1 | S - 2
+14,Lake Whitefish,Lake Whitefish,Open all year,01-01,12-31,t,f,12,6,C - 6 | S - 12
+14,Largemouth Bass,Largemouth and Smallmouth Bass or any combination,4th Sat. in June - Nov. 30,,,f,f,3,1,C - 1 | S - 3
+14,Muskellunge,Muskellunge,3rd Sat. in June - Dec. 15,,,f,f,1,0,"C - 0 | S - 1, must be greater than 137 cm (54 in.)"
+14,Northern Pike,Northern Pike,Jan. 1 - Mar. 1 & May 1 - Dec. 31,,,f,f,4,2,"C - 1 in one day | Possession limit C - 2, not more than 1 greater than 86 cm (34 in.) | Possession limit S - 4, not more than 1 greater than 86 cm (34 in.) | S - 2 in one day"
+14,Northern Sunfish,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+14,Pink Salmon,Pacific Salmon,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+14,Pumpkinseed,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+14,Rainbow Trout,Rainbow Trout,Open all year,01-01,12-31,t,f,2,1,C - 1 | S - 2
+14,Sauger,Walleye and Sauger or any combination,Jan. 1 - Mar. 1 & May 1 - Dec. 31,,,f,f,4,2,"C - 1 in one day | Possession limit C - 2, none between 41-56 cm (16.1 - 22 in.), not more than 1 greater than 56 cm (22 in.) | Possession limit S - 4, none between 41 - 56 cm (16.1 - 22 in.), not more than 1 greater than 56 cm (22 in.) | S - 2 in one day"
+14,Smallmouth Bass,Largemouth and Smallmouth Bass or any combination,4th Sat. in June - Nov. 30,,,f,f,3,1,C - 1 | S - 3
+14,Walleye,Walleye and Sauger or any combination,Jan. 1 - Mar. 1 & May 1 - Dec. 31,,,f,f,4,2,"C - 1 in one day | Possession limit C - 2, none between 41-56 cm (16.1 - 22 in.), not more than 1 greater than 56 cm (22 in.) | Possession limit S - 4, none between 41 - 56 cm (16.1 - 22 in.), not more than 1 greater than 56 cm (22 in.) | S - 2 in one day"
+14,White Crappie,Crappie,Open all year,01-01,12-31,t,f,30,10,C - 10 | S - 30
+14,Yellow Perch,Yellow Perch,Open all year,01-01,12-31,t,f,50,25,C - 12 in one day | Possession limit C - 25 | Possession limit S - 50 | S - 25 in one day
+15,Atlantic Salmon,Atlantic Salmon,Closed all year,,,f,t,,,
+15,Black Crappie,Crappie,Open all year,01-01,12-31,t,f,30,10,C - 10 | S - 30
+15,Bluegill,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+15,Brook Trout,Brook Trout,Jan. 1 - Sept. 30,01-01,09-30,f,f,5,2,C - 2 | S - 5
+15,Brown Trout,Brown Trout,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+15,Channel Catfish,Channel Catfish,Open all year,01-01,12-31,t,f,12,6,C - 6 | S - 12
+15,Chinook Salmon,Pacific Salmon,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+15,Coho Salmon,Pacific Salmon,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+15,Green Sunfish,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+15,Lake Sturgeon,Lake Sturgeon,Closed all year,,,f,t,,,
+15,Lake Trout,Lake Trout,Jan. 1 - Sept. 30,01-01,09-30,f,f,2,1,C - 1 | S - 2
+15,Lake Whitefish,Lake Whitefish,Open all year,01-01,12-31,t,f,12,6,C - 6 | S - 12
+15,Largemouth Bass,Largemouth and Smallmouth Bass or any combination,4th Sat. in June - Nov. 30,,,f,f,6,2,C - 2 | S - 6
+15,Muskellunge,Muskellunge,1st Sat. in June - Dec. 15,,,f,f,1,0,"C - 0 | S - 1, must be greater than 91 cm (36 in.)"
+15,Northern Pike,Northern Pike,Jan. 1 - Mar. 31 & 3rd Sat. in May - Dec. 31,,,f,f,6,2,C - 2 | S - 6
+15,Northern Sunfish,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+15,Pink Salmon,Pacific Salmon,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+15,Pumpkinseed,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+15,Rainbow Trout,Rainbow Trout,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+15,Sauger,Walleye and Sauger or any combination,Jan. 1 - Mar. 15 & 3rd Sat. in May - Dec. 31,,,f,f,4,2,"C - 2, not more than 1 greater than 46 cm (18.1 in.) | S - 4, not more than 1 greater than 46 cm (18.1 in.)"
+15,Smallmouth Bass,Largemouth and Smallmouth Bass or any combination,4th Sat. in June - Nov. 30,,,f,f,6,2,C - 2 | S - 6
+15,Splake,Splake,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+15,Walleye,Walleye and Sauger or any combination,Jan. 1 - Mar. 15 & 3rd Sat. in May - Dec. 31,,,f,f,4,2,"C - 2, not more than 1 greater than 46 cm (18.1 in.) | S - 4, not more than 1 greater than 46 cm (18.1 in.)"
+15,White Crappie,Crappie,Open all year,01-01,12-31,t,f,30,10,C - 10 | S - 30
+15,Yellow Perch,Yellow Perch,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+16,Atlantic Salmon,Atlantic Salmon,4th Sat. in Apr. to Sept 30,,,f,f,0,0,C - 0 | S - 0
+16,Black Crappie,Crappie,Open all year,01-01,12-31,t,f,30,10,C - 10 | S - 30
+16,Bluegill,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+16,Brook Trout,Brook Trout,4th Sat. in Apr. - Sept. 30,,,f,f,5,2,C - 2 | S - 5
+16,Brown Trout,Brown Trout,4th Sat. in Apr. - Sept. 30,,,f,f,5,2,C - 2 | S - 5
+16,Channel Catfish,Channel Catfish,Open all year,01-01,12-31,t,f,12,6,C - 6 | S - 12
+16,Chinook Salmon,Pacific Salmon,4th Sat. in Apr. - Sept. 30,,,f,f,5,2,C - 2 | S - 5
+16,Coho Salmon,Pacific Salmon,4th Sat. in Apr. - Sept. 30,,,f,f,5,2,C - 2 | S - 5
+16,Green Sunfish,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+16,Lake Sturgeon,Lake Sturgeon,Closed all year,,,f,t,,,
+16,Lake Trout,Lake Trout,Jan. 1 - Sept. 30,01-01,09-30,f,f,2,1,C - 1 | S - 2
+16,Lake Whitefish,Lake Whitefish,Open all year,01-01,12-31,t,f,12,6,C - 6 | S - 12
+16,Largemouth Bass,Largemouth and Smallmouth Bass or any combination,4th Sat. in June - Nov. 30,,,f,f,6,2,C - 2 | S - 6
+16,Muskellunge,Muskellunge,1st Sat. in June - Dec. 15,,,f,f,1,0,"C - 0 | S - 1, must be greater than 91 cm (36 in.)"
+16,Northern Pike,Northern Pike,Jan. 1 - Mar. 31 & 2nd Sat. in May - Dec. 31,,,f,f,6,2,C - 2 | S - 6
+16,Northern Sunfish,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+16,Pink Salmon,Pacific Salmon,4th Sat. in Apr. - Sept. 30,,,f,f,5,2,C - 2 | S - 5
+16,Pumpkinseed,Sunfish,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+16,Rainbow Trout,Rainbow Trout,4th Sat. in Apr. - Sept. 30,,,f,f,2,1,C - 1 | S - 2
+16,Sauger,Walleye and Sauger or any combination,Jan. 1 - Mar. 15 & 2nd Sat. in May - Dec. 31,,,f,f,4,2,"C - 2, not more than 1 greater than 46 cm (18.1 in.) | S - 4, not more than 1 greater than 46 cm (18.1 in.)"
+16,Smallmouth Bass,Largemouth and Smallmouth Bass or any combination,4th Sat. in June - Nov. 30,,,f,f,6,2,C - 2 | S - 6
+16,Splake,Splake,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+16,Walleye,Walleye and Sauger or any combination,Jan. 1 - Mar. 15 & 2nd Sat. in May - Dec. 31,,,f,f,4,2,"C - 2, not more than 1 greater than 46 cm (18.1 in.) | S - 4, not more than 1 greater than 46 cm (18.1 in.)"
+16,White Crappie,Crappie,Open all year,01-01,12-31,t,f,30,10,C - 10 | S - 30
+16,Yellow Perch,Yellow Perch,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+17,Atlantic Salmon,Atlantic Salmon,4th Sat. in Apr. to Sept 30,,,f,f,0,0,C - 0 | S - 0
+17,Black Crappie,Crappie,Open all year,01-01,12-31,t,f,30,10,C - 10 | S - 30
+17,Bluegill,Sunfish,Open all year,01-01,12-31,t,f,300,15,"C - 15 | S - 300, only 30 may be greater than 18 cm (7.1 in.)"
+17,Brook Trout,Brook Trout,4th Sat. in Apr. - Sept. 30,,,f,f,2,1,C - 1 | S - 2
+17,Brown Trout,Brown Trout,4th Sat. in Apr. - Sept. 30,,,f,f,5,2,C - 2 | S - 5
+17,Channel Catfish,Channel Catfish,4th Sat. in Apr. - Nov. 15,,,f,f,12,6,C - 6 | S - 12
+17,Chinook Salmon,Pacific Salmon,4th Sat. in Apr. - Sept. 30,,,f,f,5,2,C - 2 | S - 5
+17,Coho Salmon,Pacific Salmon,4th Sat. in Apr. - Sept. 30,,,f,f,5,2,C - 2 | S - 5
+17,Green Sunfish,Sunfish,Open all year,01-01,12-31,t,f,300,15,"C - 15 | S - 300, only 30 may be greater than 18 cm (7.1 in.)"
+17,Lake Sturgeon,Lake Sturgeon,Closed all year,,,f,t,,,
+17,Lake Trout,Lake Trout,4th Sat. in Apr. - Sept. 30,,,f,f,3,1,C - 1 | S - 3
+17,Lake Whitefish,Lake Whitefish,4th Sat. in Apr. - Nov. 15,,,f,f,12,6,C - 6 | S - 12
+17,Largemouth Bass,Largemouth and Smallmouth Bass or any combination,3rd Sat. in June - Dec. 15,,,f,f,6,2,C - 2 | S - 6
+17,Muskellunge,Muskellunge,1st Sat. in June - Dec. 15,,,f,f,1,0,"C - 0 | S - 1, must be greater than 112 cm (44 in.)"
+17,Northern Pike,Northern Pike,Open all year,01-01,12-31,t,f,6,2,C - 2 | S - 6
+17,Northern Sunfish,Sunfish,Open all year,01-01,12-31,t,f,300,15,"C - 15 | S - 300, only 30 may be greater than 18 cm (7.1 in.)"
+17,Pink Salmon,Pacific Salmon,4th Sat. in Apr. - Sept. 30,,,f,f,5,2,C - 2 | S - 5
+17,Pumpkinseed,Sunfish,Open all year,01-01,12-31,t,f,300,15,"C - 15 | S - 300, only 30 may be greater than 18 cm (7.1 in.)"
+17,Rainbow Trout,Rainbow Trout,4th Sat. in Apr. - Sept. 30,,,f,f,2,1,C - 1 | S - 2
+17,Sauger,Walleye and Sauger or any combination,2nd Sat. in May - Nov. 15,,,f,f,4,1,"C - 1, must be between 35 - 50 cm (13.8 - 19.7 in.) | S - 4, must be between 35 - 50 cm (13.8 - 19.7 in.)"
+17,Smallmouth Bass,Largemouth and Smallmouth Bass or any combination,3rd Sat. in June - Dec. 15,,,f,f,6,2,C - 2 | S - 6
+17,Walleye,Walleye and Sauger or any combination,2nd Sat. in May - Nov. 15,,,f,f,4,1,"C - 1, must be between 35 - 50 cm (13.8 - 19.7 in.) | S - 4, must be between 35 - 50 cm (13.8 - 19.7 in.)"
+17,White Crappie,Crappie,Open all year,01-01,12-31,t,f,30,10,C - 10 | S - 30
+17,Yellow Perch,Yellow Perch,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+18,Atlantic Salmon,Atlantic Salmon,Closed all year,,,f,t,,,
+18,Black Crappie,Crappie,Open all year,01-01,12-31,t,f,30,10,C - 10 | S - 30
+18,Bluegill,Sunfish,Open all year,01-01,12-31,t,f,300,15,"C - 15 | S - 300, only 30 may be greater than 18 cm (7.1 in.)"
+18,Brook Trout,Brook Trout,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+18,Brown Trout,Brown Trout,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+18,Channel Catfish,Channel Catfish,Open all year,01-01,12-31,t,f,12,6,C - 6 | S - 12
+18,Chinook Salmon,Pacific Salmon,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+18,Coho Salmon,Pacific Salmon,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+18,Green Sunfish,Sunfish,Open all year,01-01,12-31,t,f,300,15,"C - 15 | S - 300, only 30 may be greater than 18 cm (7.1 in.)"
+18,Lake Sturgeon,Lake Sturgeon,Closed all year,,,f,t,,,
+18,Lake Trout,Lake Trout,4th Sat. in May - Sept. 8,,,f,f,2,1,C - 1 | S - 2
+18,Lake Whitefish,Lake Whitefish,Open all year,01-01,12-31,t,f,12,6,C - 6 | S - 12
+18,Largemouth Bass,Largemouth and Smallmouth Bass or any combination,3rd Sat. in June - Dec. 15,,,f,f,6,2,C - 2 | S - 6
+18,Muskellunge,Muskellunge,1st Sat. in June - Dec. 15,,,f,f,1,0,"C - 0 | S - 1, must be greater than 91 cm (36 in.)"
+18,Northern Pike,Northern Pike,Jan. 1 - Mar. 31 & 2nd Sat. in May - Dec. 31,,,f,f,6,2,C - 2 | S - 6
+18,Northern Sunfish,Sunfish,Open all year,01-01,12-31,t,f,300,15,"C - 15 | S - 300, only 30 may be greater than 18 cm (7.1 in.)"
+18,Pink Salmon,Pacific Salmon,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+18,Pumpkinseed,Sunfish,Open all year,01-01,12-31,t,f,300,15,"C - 15 | S - 300, only 30 may be greater than 18 cm (7.1 in.)"
+18,Rainbow Trout,Rainbow Trout,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+18,Sauger,Walleye and Sauger or any combination,Jan. 1 - Mar. 1 & 2nd Sat. in May - Dec. 31,,,f,f,4,2,"C - 2, must be between 40 - 50 cm (15.7 – 19.7 in.) | S - 4, must be between 40 - 50 cm (15.7 – 19.7 in.)"
+18,Smallmouth Bass,Largemouth and Smallmouth Bass or any combination,3rd Sat. in June - Dec. 15,,,f,f,6,2,C - 2 | S - 6
+18,Splake,Splake,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+18,Walleye,Walleye and Sauger or any combination,Jan. 1 - Mar. 1 & 2nd Sat. in May - Dec. 31,,,f,f,4,2,"C - 2, must be between 40 - 50 cm (15.7 – 19.7 in.) | S - 4, must be between 40 - 50 cm (15.7 – 19.7 in.)"
+18,White Crappie,Crappie,Open all year,01-01,12-31,t,f,30,10,C - 10 | S - 30
+18,Yellow Perch,Yellow Perch,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50
+19,Atlantic Salmon,Atlantic Salmon,Open all year,01-01,12-31,t,f,1,0,C - 0 | S - 1
+19,Black Crappie,Crappie,Open all year,01-01,12-31,t,f,30,10,C - 10 | S - 30
+19,Bluegill,Sunfish,Open all year,01-01,12-31,t,f,100,50,C - 50 | S - 100
+19,Brown Trout,Brown Trout,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+19,Channel Catfish,Channel Catfish,Open all year,01-01,12-31,t,f,12,6,C - 6 | S - 12
+19,Chinook Salmon,Pacific Salmon,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+19,Coho Salmon,Pacific Salmon,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+19,Green Sunfish,Sunfish,Open all year,01-01,12-31,t,f,100,50,C - 50 | S - 100
+19,Lake Sturgeon,Lake Sturgeon,Closed all year,,,f,t,,,
+19,Lake Trout,Lake Trout,Jan. 1 - Sept. 30 & Dec. 1 - Dec. 31,,,f,f,3,1,C - 1 | S - 3
+19,Lake Whitefish,Lake Whitefish,Open all year,01-01,12-31,t,f,12,6,C - 6 | S - 12
+19,Largemouth Bass,Largemouth and Smallmouth Bass or any combination,4th Sat. in June - Nov. 30,,,f,f,6,2,C - 2 | S - 6
+19,Muskellunge,Muskellunge,1st Sat. in June - Dec. 15,,,f,f,1,0,"C - 0 | S - 1, must be greater than 112 cm (44 in.)"
+19,Northern Pike,Northern Pike,Open all year,01-01,12-31,t,f,6,2,C - 2 | S - 6
+19,Northern Sunfish,Sunfish,Open all year,01-01,12-31,t,f,100,50,C - 50 | S - 100
+19,Pink Salmon,Pacific Salmon,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+19,Pumpkinseed,Sunfish,Open all year,01-01,12-31,t,f,100,50,C - 50 | S - 100
+19,Rainbow Trout,Rainbow Trout,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+19,Sauger,Walleye and Sauger or any combination,Open all year,01-01,12-31,t,f,6,2,C - 2 | S - 6
+19,Smallmouth Bass,Largemouth and Smallmouth Bass or any combination,4th Sat. in June - Nov. 30,,,f,f,6,2,C - 2 | S - 6
+19,Walleye,Walleye and Sauger or any combination,Open all year,01-01,12-31,t,f,6,2,C - 2 | S - 6
+19,White Crappie,Crappie,Open all year,01-01,12-31,t,f,30,10,C - 10 | S - 30
+19,Yellow Perch,Yellow Perch,Open all year,01-01,12-31,t,f,100,50,C - 25 in one day | Possession limit C - 50 | Possession limit S - 100 | S - 50 in one day
+20,Atlantic Salmon,Atlantic Salmon,Open all year,01-01,12-31,t,f,1,0,"C - 0 | S - 1, must be greater than 63 cm (24.8 in.)"
+20,Black Crappie,Crappie,Open all year,01-01,12-31,t,f,30,10,C - 10 | S - 30
+20,Bluegill,Sunfish,Open all year,01-01,12-31,t,f,100,50,C - 50 | S - 100
+20,Brown Trout,Brown Trout,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+20,Channel Catfish,Channel Catfish,Open all year,01-01,12-31,t,f,12,6,C - 6 | S - 12
+20,Chinook Salmon,Pacific Salmon,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+20,Coho Salmon,Pacific Salmon,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+20,Green Sunfish,Sunfish,Open all year,01-01,12-31,t,f,100,50,C - 50 | S - 100
+20,Lake Sturgeon,Lake Sturgeon,Closed all year,,,f,t,,,
+20,Lake Trout,Lake Trout,Jan. 1 - Sept. 30 & Dec. 1 - Dec. 31,,,f,f,3,1,C - 1 | S - 3
+20,Lake Whitefish,Lake Whitefish,Open all year,01-01,12-31,t,f,12,6,C - 6 | S - 12
+20,Largemouth Bass,Largemouth Bass,January 1 to May 10,01-01,05-10,f,f,0,0,C - 0 | S - 0
+20,Largemouth Bass,Largemouth Bass,Third Saturday in June to December 31,,,f,f,6,2,C - 2 | S - 6
+20,Muskellunge,Muskellunge,3rd Sat. in June - Dec. 15,,,f,f,1,0,"C - 0 | S - 1, must be greater than 137 cm (54 in.)"
+20,Northern Pike,Northern Pike,Jan. 1 - Mar. 31 & 1st Sat. in May - Dec. 31,,,f,f,6,2,C - 2 | S - 6
+20,Northern Sunfish,Sunfish,Open all year,01-01,12-31,t,f,100,50,C - 50 | S - 100
+20,Pink Salmon,Pacific Salmon,Open all year,01-01,12-31,t,f,5,2,C - 2 | S - 5
+20,Pumpkinseed,Sunfish,Open all year,01-01,12-31,t,f,100,50,C - 50 | S - 100
+20,Rainbow Trout,Rainbow Trout,Open all year,01-01,12-31,t,f,2,1,C - 1 | S - 2
+20,Sauger,Walleye and Sauger or any combination,Jan. 1 - Mar.1 & the 1st Sat. in May - Dec. 31,,,f,f,4,2,"C - 2, not more than 1 greater than 63 cm (24.8 in.) | S - 4, not more than 1 greater than 63 cm (24.8 in.)"
+20,Smallmouth Bass,Smallmouth Bass,First Saturday in July to December 31,,,f,f,6,2,C - 2 | S - 6
+20,Smallmouth Bass,Smallmouth Bass,January 1 to May 10,01-01,05-10,f,f,0,0,C - 0 | S - 0
+20,Walleye,Walleye and Sauger or any combination,Jan. 1 - Mar.1 & the 1st Sat. in May - Dec. 31,,,f,f,4,2,"C - 2, not more than 1 greater than 63 cm (24.8 in.) | S - 4, not more than 1 greater than 63 cm (24.8 in.)"
+20,White Crappie,Crappie,Open all year,01-01,12-31,t,f,30,10,C - 10 | S - 30
+20,Yellow Perch,Yellow Perch,Open all year,01-01,12-31,t,f,50,25,C - 25 | S - 50

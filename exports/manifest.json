@@ -1,0 +1,15 @@
+{
+  "generated_at": "2026-12-17T21:00:34+00:00",
+  "attribution": "Contains information licensed under the Open Government Licence – Ontario.",
+  "rows": {
+    "lake_report_card": 16540,
+    "stocking_events": 173118,
+    "stocking_by_year_species": 7288,
+    "waterbody_species": 91389,
+    "species_diversity_by_fmz": 20,
+    "hidden_gems": 232,
+    "access_points": 3750,
+    "advisory_summary": 10246,
+    "zone_regulations": 433
+  }
+}
