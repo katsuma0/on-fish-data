@@ -1,4 +1,4 @@
-.PHONY: help up down wait extract transform load export quality test queries all clean
+.PHONY: help up down wait extract transform load export quality map test queries all clean
 
 PYTHON ?= python
 PSQL_URL ?= postgresql://fish:fish@localhost:5432/fishfinder
@@ -10,9 +10,10 @@ help:
 	@echo "make load       build the star schema in Postgres"
 	@echo "make export     write the Tableau CSVs to exports/"
 	@echo "make quality    regenerate docs/data_quality.md"
+	@echo "make map        rebuild the web map data in docs/map/data"
 	@echo "make test       run pytest"
 	@echo "make queries    run every query in queries/ and print the results"
-	@echo "make all        extract -> transform -> load -> export -> quality"
+	@echo "make all        extract -> transform -> load -> export -> quality -> map"
 
 up:
 	docker compose up -d --wait
@@ -35,13 +36,16 @@ export:
 quality:
 	$(PYTHON) -m etl.quality
 
+map:
+	$(PYTHON) -m etl.build_map
+
 test:
 	$(PYTHON) -m pytest -q
 
 queries:
 	@for f in queries/*.sql; do echo "\n=== $$f"; psql "$(PSQL_URL)" -X -q -f $$f; done
 
-all: extract load export quality
+all: extract load export quality map
 
 clean:
 	rm -rf data/raw data/processed

@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ontario Fish Finder – interactive map</title>
+<meta name="description" content="Interactive map of Ontario lakes: fish species, stocking, access points, fishing zones and eating advisories. Independent open-data project.">
+<link rel="stylesheet" href="map/vendor/leaflet.css">
+<style>
+  :root {
+    --ink: #14232e; --muted: #5b6b76; --line: #d9e0e4; --panel: #ffffff; --wash: #f3f6f7;
+    --accent: #0b5d7a; --a: #0b6e4f; --b: #58a55c; --c: #d9b23a; --d: #dd8a3a; --e: #9aa3a9;
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; }
+  body { font: 14px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); display: flex; }
+  h1 { font-size: 18px; margin: 0; letter-spacing: -0.01em; }
+  h2 { font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin: 18px 0 8px; }
+  h3 { font-size: 17px; margin: 0 0 2px; }
+  button, select, input { font: inherit; color: inherit; }
+  a { color: var(--accent); }
+
+  #sidebar { width: 310px; flex: none; background: var(--panel); border-right: 1px solid var(--line);
+             display: flex; flex-direction: column; z-index: 1001; }
+  #sidebar header { padding: 14px 16px 10px; border-bottom: 1px solid var(--line); }
+  #sidebar header p { margin: 4px 0 0; color: var(--muted); font-size: 12.5px; }
+  #controls { padding: 0 16px 12px; overflow-y: auto; flex: 1; }
+  #sidebar footer { padding: 10px 16px; border-top: 1px solid var(--line); font-size: 11.5px; color: var(--muted); background: var(--wash); }
+
+  label.row { display: flex; align-items: center; gap: 8px; padding: 3px 0; cursor: pointer; }
+  label.row input { margin: 0; width: 15px; height: 15px; accent-color: var(--accent); }
+  label.row .n { margin-left: auto; color: var(--muted); font-variant-numeric: tabular-nums; font-size: 12px; }
+  .swatch { width: 12px; height: 12px; border-radius: 50%; flex: none; border: 1px solid rgba(0,0,0,.25); }
+  .swatch.ring { background: transparent; border: 2.5px solid #7a1fa2; }
+  .swatch.sq { border-radius: 2px; background: #1c3f5e; }
+  .swatch.zone { border-radius: 2px; background: transparent; border: 2px solid #3c6e8f; }
+  .field { margin-bottom: 8px; }
+  .field > span { display: block; font-size: 12px; color: var(--muted); margin-bottom: 3px; }
+  select, input[type=search] { width: 100%; padding: 7px 8px; border: 1px solid var(--line); border-radius: 6px; background: #fff; }
+  select:focus, input:focus, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .grades { display: flex; gap: 6px; }
+  .grades label { flex: 1; text-align: center; border: 1px solid var(--line); border-radius: 6px; padding: 5px 0; cursor: pointer; font-weight: 600; user-select: none; }
+  .grades input { position: absolute; opacity: 0; pointer-events: none; }
+  .grades label:has(input:checked) { color: #fff; border-color: transparent; }
+  .grades label:has(input:focus-visible) { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .grades .gA:has(input:checked) { background: var(--a); } .grades .gB:has(input:checked) { background: var(--b); }
+  .grades .gC:has(input:checked) { background: var(--c); color: var(--ink); } .grades .gD:has(input:checked) { background: var(--d); color: var(--ink); }
+  .grades .gE:has(input:checked) { background: var(--e); color: var(--ink); }
+  #count { font-size: 12.5px; color: var(--muted); margin: 10px 0 0; }
+  #count b { color: var(--ink); }
+  #reset { border: 0; background: none; color: var(--accent); padding: 0; cursor: pointer; text-decoration: underline; font-size: 12.5px; }
+  #results { list-style: none; margin: 4px 0 0; padding: 0; border: 1px solid var(--line); border-radius: 6px; max-height: 220px; overflow-y: auto; }
+  #results:empty { display: none; }
+  #results li button { display: flex; width: 100%; gap: 8px; align-items: center; text-align: left; border: 0; background: none; padding: 6px 8px; cursor: pointer; }
+  #results li button:hover { background: var(--wash); }
+  #results small { color: var(--muted); margin-left: auto; white-space: nowrap; }
+  .scale { display: flex; margin-top: 4px; font-size: 11px; color: var(--muted); }
+  .scale span { flex: 1; text-align: center; }
+  .scale i { display: block; height: 8px; margin-bottom: 2px; }
+
+  #map { flex: 1; min-width: 0; background: #dfe7ea; }
+  #loading { position: absolute; z-index: 1000; left: 50%; top: 14px; transform: translateX(-50%); background: var(--ink); color: #fff; padding: 6px 14px; border-radius: 20px; font-size: 13px; }
+
+  #detail { position: absolute; z-index: 1000; top: 12px; right: 12px; width: 350px; max-height: calc(100% - 40px); overflow-y: auto;
+            background: var(--panel); border-radius: 10px; box-shadow: 0 6px 24px rgba(20,35,46,.25); padding: 16px; display: none; }
+  #detail.open { display: block; }
+  #detail .close { position: absolute; top: 8px; right: 8px; border: 0; background: none; font-size: 22px; line-height: 1; cursor: pointer; color: var(--muted); padding: 4px 8px; }
+  #detail .sub { color: var(--muted); font-size: 12.5px; margin-bottom: 10px; padding-right: 24px; }
+  .badge { display: inline-flex; align-items: center; justify-content: center; width: 38px; height: 38px; border-radius: 8px; color: #fff; font-weight: 700; font-size: 20px; flex: none; }
+  .badge.C, .badge.D, .badge.E { color: var(--ink); }
+  .head { display: flex; gap: 12px; align-items: center; margin-bottom: 10px; }
+  .head .score { font-size: 12.5px; color: var(--muted); }
+  .bars { display: grid; grid-template-columns: 62px 1fr 28px; gap: 4px 8px; align-items: center; font-size: 12px; }
+  .bars .track { height: 7px; background: var(--wash); border-radius: 4px; overflow: hidden; }
+  .bars .fill { height: 100%; background: var(--accent); border-radius: 4px; }
+  .bars .v { text-align: right; font-variant-numeric: tabular-nums; color: var(--muted); }
+  .facts { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .facts div { background: var(--wash); border-radius: 6px; padding: 7px 9px; }
+  .facts b { display: block; font-size: 15px; font-variant-numeric: tabular-nums; }
+  .facts span { font-size: 11.5px; color: var(--muted); }
+  .chips { display: flex; flex-wrap: wrap; gap: 4px; }
+  .chips span { background: #e3eef2; color: #0b4860; border-radius: 12px; padding: 2px 9px; font-size: 12px; }
+  .note { background: #f6efe0; border-left: 3px solid #b98a1d; padding: 7px 10px; border-radius: 0 6px 6px 0; font-size: 12.5px; margin-top: 10px; }
+  .note.gem { background: #f3e9f8; border-color: #7a1fa2; }
+  table { border-collapse: collapse; width: 100%; font-size: 12.5px; }
+  th { text-align: left; font-weight: 600; color: var(--muted); font-size: 11.5px; padding: 3px 6px 3px 0; border-bottom: 1px solid var(--line); }
+  td { padding: 4px 6px 4px 0; border-bottom: 1px solid var(--wash); vertical-align: top; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 5px; border: 1px solid rgba(0,0,0,.2); }
+  .fine { font-size: 11.5px; color: var(--muted); margin-top: 10px; }
+  .leaflet-tooltip.zone-label { background: none; border: 0; box-shadow: none; color: #2c536e; font-weight: 700; font-size: 12px; text-shadow: 0 0 3px #fff, 0 0 3px #fff, 0 0 3px #fff; }
+  #toggle { display: none; }
+
+  @media (max-width: 760px) {
+    body { display: block; }
+    #sidebar { position: absolute; inset: 0 auto 0 0; width: min(310px, 88vw); transform: translateX(-100%); transition: transform .2s; box-shadow: 0 0 24px rgba(0,0,0,.3); }
+    #sidebar.open { transform: none; }
+    #map { position: absolute; inset: 0; }
+    #toggle { display: block; position: absolute; z-index: 1002; top: 10px; left: 10px; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 8px 12px; font-weight: 600; box-shadow: 0 2px 8px rgba(0,0,0,.2); cursor: pointer; }
+    #sidebar.open ~ #toggle { left: calc(min(310px, 88vw) + 10px); }
+    #detail { top: auto; bottom: 0; left: 0; right: 0; width: auto; max-height: 58%; border-radius: 14px 14px 0 0; }
+    .leaflet-top.leaflet-left { top: 48px; }
+  }
+</style>
+</head>
+<body>
+
+<aside id="sidebar" aria-label="Map controls">
+  <header>
+    <h1>Ontario Fish Finder</h1>
+    <p>Where to fish, what you'll catch, the rules, and whether it's safe to eat.</p>
+  </header>
+
+  <div id="controls">
+    <h2>Find a lake</h2>
+    <div class="field">
+      <input type="search" id="search" placeholder="Search by name, e.g. Simcoe" autocomplete="off" aria-label="Search lakes by name">
+      <ul id="results"></ul>
+    </div>
+
+    <h2>Filter</h2>
+    <div class="field"><span>Sport fish recorded in the lake</span>
+      <select id="species"><option value="">Any species</option></select></div>
+    <div class="field"><span>Fisheries Management Zone</span>
+      <select id="zone"><option value="">All zones</option></select></div>
+    <div class="field"><span>Grade (project ranking, A = best)</span>
+      <div class="grades" id="grades">
+        <label class="gA"><input type="checkbox" value="A" checked>A</label>
+        <label class="gB"><input type="checkbox" value="B" checked>B</label>
+        <label class="gC"><input type="checkbox" value="C" checked>C</label>
+        <label class="gD"><input type="checkbox" value="D" checked>D</label>
+        <label class="gE"><input type="checkbox" value="E" checked>E</label>
+      </div></div>
+    <label class="row"><input type="checkbox" id="fAccess">Has a mapped access point</label>
+    <label class="row"><input type="checkbox" id="fStocked">Stocked in the last 10 years</label>
+    <label class="row"><input type="checkbox" id="fAdvisory">Has eating-advisory data</label>
+    <p id="count" aria-live="polite"></p>
+
+    <h2>Layers</h2>
+    <label class="row"><input type="checkbox" data-layer="lakes" checked><i class="swatch" style="background:var(--b)"></i>Lakes and rivers<span class="n" id="nLakes"></span></label>
+    <label class="row"><input type="checkbox" data-layer="gems" checked><i class="swatch ring"></i>Hidden gems<span class="n" id="nGems"></span></label>
+    <label class="row"><input type="checkbox" data-layer="access"><i class="swatch sq"></i>Access points<span class="n" id="nAccess"></span></label>
+    <label class="row"><input type="checkbox" data-layer="advisories"><i class="swatch" style="background:#f0b35a"></i>Eating advisories<span class="n" id="nAdv"></span></label>
+    <label class="row"><input type="checkbox" data-layer="zones" checked><i class="swatch zone"></i>Fishing zones<span class="n">20</span></label>
+
+    <h2>Eating-advisory colours</h2>
+    <div class="scale" id="mealScale"></div>
+    <p class="fine" style="margin-top:4px">Advised meals a month, general population. With a species selected, advisory dots show that species.</p>
+  </div>
+
+  <footer>
+    Contains information licensed under the Open Government Licence – Ontario.
+    Independent project, not affiliated with the Government of Ontario. Not fishing or health advice.
+    <span id="asof"></span> · <a href="https://github.com/katsuma0/on-fish-data">Source and methods</a>
+  </footer>
+</aside>
+
+<button id="toggle" type="button" aria-controls="sidebar" aria-expanded="false">Filters</button>
+<main id="map" aria-label="Map of Ontario"></main>
+<div id="loading" role="status">Loading map data…</div>
+<section id="detail" aria-live="polite"></section>
+
+<script src="map/vendor/leaflet.js"></script>
+<script>
+(async function () {
+  "use strict";
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const fmt = (n) => (n == null ? "–" : Number(n).toLocaleString("en-CA"));
+  const css = (v) => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+  const GRADE = { A: css("--a"), B: css("--b"), C: css("--c"), D: css("--d"), E: css("--e") };
+  const GRADE_ORDER = ["E", "D", "C", "B", "A"];           // drawn in this order so the best sit on top
+
+  // meals a month -> colour (red = do not eat ... blue = least restrictive)
+  const MEAL_STEPS = [[0, "#a50f15", "0"], [2, "#e6550d", "1–2"], [4, "#f0b35a", "4"], [8, "#c7dcef", "8"], [16, "#6baed6", "12–16"], [99, "#08519c", "16+"]];
+  const mealColour = (m) => { if (m == null) return "#bbb"; for (const [max, col] of MEAL_STEPS) if (m <= max) return col; return "#08519c"; };
+  $("mealScale").innerHTML = MEAL_STEPS.map(([, c, l]) => `<span><i style="background:${c}"></i>${l}</span>`).join("");
+
+  // ---- map -----------------------------------------------------------------
+  const map = L.map("map", { preferCanvas: true, zoomSnap: 0.5, minZoom: 4 }).setView([47.2, -84.5], 5.5);
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+    maxZoom: 18, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+  }).addTo(map);
+  map.attributionControl.addAttribution("Data: Open Government Licence – Ontario");
+  map.createPane("zones").style.zIndex = 350;              // under the point layers
+  const canvas = L.canvas({ padding: 0.3 });
+  const layers = { zones: L.layerGroup(), lakes: L.layerGroup(), advisories: L.layerGroup(), access: L.layerGroup(), gems: L.layerGroup() };
+
+  // ---- data ----------------------------------------------------------------
+  const get = (f) => fetch("map/data/" + f).then((r) => { if (!r.ok) throw new Error(f + " " + r.status); return r.json(); });
+  let meta, lakesRaw, advRaw, accRaw, regs, zones;
+  try {
+    [meta, lakesRaw, advRaw, accRaw, regs, zones] = await Promise.all(
+      ["meta.json", "lakes.json", "advisories.json", "access.json", "regulations.json", "zones.geojson"].map(get));
+  } catch (err) {
+    $("loading").textContent = "Could not load map data (" + err.message + ").";
+    return;
+  }
+  const toObjects = (t) => t.rows.map((r) => Object.fromEntries(t.cols.map((c, i) => [c, r[i]])));
+  const lakes = toObjects(lakesRaw), advisories = toObjects(advRaw), access = toObjects(accRaw);
+  const SP = meta.species;
+  const byLid = new Map(lakes.map((l) => [l.lid, l]));
+  const advByLid = new Map();
+  for (const a of advisories) if (a.lid) (advByLid.get(a.lid) || advByLid.set(a.lid, []).get(a.lid)).push(a);
+
+  $("nLakes").textContent = fmt(lakes.length); $("nGems").textContent = fmt(meta.counts.gems);
+  $("nAccess").textContent = fmt(access.length); $("nAdv").textContent = fmt(advisories.length);
+  $("asof").textContent = "Data as of " + meta.generated_at.slice(0, 10);
+  for (const s of meta.sportSpecies) $("species").add(new Option(s, SP.indexOf(s)));
+  for (let z = 1; z <= 20; z++) $("zone").add(new Option("Zone " + z, z));
+
+  // ---- zones ---------------------------------------------------------------
+  const zoneStyle = { pane: "zones", color: "#3c6e8f", weight: 1.2, fillColor: "#3c6e8f", fillOpacity: 0.03 };
+  const zoneLayer = L.geoJSON(zones, {
+    style: zoneStyle,
+    onEachFeature(f, layer) {
+      layer.bindTooltip("Zone " + f.properties.fmz_id, { permanent: true, direction: "center", className: "zone-label", pane: "zones" });
+      layer.on("click", () => showZone(f.properties));
+    },
+  }).addTo(layers.zones);
+
+  // ---- markers -------------------------------------------------------------
+  const radius = () => { const z = map.getZoom(); return z < 6 ? 2.2 : z < 7.5 ? 3 : z < 9 ? 4.2 : z < 11 ? 6 : 8; };
+  lakes.sort((a, b) => GRADE_ORDER.indexOf(a.grade) - GRADE_ORDER.indexOf(b.grade) || a.score - b.score);
+  for (const l of lakes) {
+    l.marker = L.circleMarker([l.lat, l.lon], { renderer: canvas, radius: 3, weight: 0.6, color: "rgba(20,35,46,.55)", fillColor: GRADE[l.grade], fillOpacity: 0.9 })
+      .on("click", () => showLake(l));
+    l.marker.bindTooltip(() => `<b>${esc(l.name)}</b> · grade ${l.grade}`, { direction: "top", offset: [0, -4] });
+    if (l.gem) {
+      l.gemMarker = L.circleMarker([l.lat, l.lon], { renderer: canvas, radius: 8, weight: 2.5, color: "#7a1fa2", fill: false, interactive: false });
+    }
+  }
+  for (const a of access) {
+    L.circleMarker([a.lat, a.lon], { renderer: canvas, radius: 3, weight: 1, color: "#fff", fillColor: "#1c3f5e", fillOpacity: 1 })
+      .bindPopup(() => `<b>${esc(a.name || "Unnamed access point")}</b><br>${esc(a.type || "")}` +
+        (a.waterbody ? `<br>On: ${esc(a.waterbody)}` : "") + `<br>Parking: ${esc(a.parking)} · Fee: ${esc(a.fee)}`)
+      .addTo(layers.access);
+  }
+  for (const a of advisories) {
+    a.marker = L.circleMarker([a.lat, a.lon], { renderer: canvas, radius: 5, weight: 1, color: "#fff", fillOpacity: 0.95 })
+      .on("click", () => showAdvisory(a));
+    a.marker.bindTooltip(() => `<b>${esc(a.name)}</b> · eating advisory`, { direction: "top", offset: [0, -4] });
+  }
+
+  // ---- filtering -----------------------------------------------------------
+  const state = () => ({
+    species: $("species").value === "" ? null : Number($("species").value),
+    zone: $("zone").value === "" ? null : Number($("zone").value),
+    grades: new Set([...document.querySelectorAll("#grades input:checked")].map((i) => i.value)),
+    access: $("fAccess").checked, stocked: $("fStocked").checked, advisory: $("fAdvisory").checked,
+  });
+  const matches = (l, s) =>
+    s.grades.has(l.grade) && (s.zone == null || l.fmz === s.zone) && (s.species == null || l.sport.includes(s.species)) &&
+    (!s.access || l.access > 0) && (!s.stocked || l.stockRecent > 0) && (!s.advisory || l.advisorySpecies > 0);
+
+  function refresh() {
+    const s = state(), r = radius();
+    layers.lakes.clearLayers(); layers.gems.clearLayers(); layers.advisories.clearLayers();
+    let shown = 0;
+    for (const l of lakes) {
+      if (!matches(l, s)) continue;
+      shown++;
+      l.marker.setRadius(r).addTo(layers.lakes);
+      if (l.gemMarker) l.gemMarker.setRadius(r + 4).addTo(layers.gems);
+    }
+    for (const a of advisories) {
+      if (s.zone != null && a.fmz !== s.zone) continue;
+      let meals = a.meals;
+      if (s.species != null) { const f = a.fish.find((x) => x[0] === s.species); if (!f) continue; meals = f[1]; }
+      a.marker.setStyle({ fillColor: mealColour(meals) }).addTo(layers.advisories);
+    }
+    zoneLayer.setStyle((f) => ({ ...zoneStyle, weight: s.zone === f.properties.fmz_id ? 3 : 1.2, fillOpacity: s.zone === f.properties.fmz_id ? 0.08 : 0.03 }));
+    const filtered = shown !== lakes.length;
+    $("count").innerHTML = `<b>${fmt(shown)}</b> of ${fmt(lakes.length)} waters shown` + (filtered ? ' · <button id="reset" type="button">reset filters</button>' : "");
+    if (filtered) $("reset").onclick = reset;
+  }
+  function reset() {
+    $("species").value = ""; $("zone").value = "";
+    document.querySelectorAll("#grades input").forEach((i) => (i.checked = true));
+    $("fAccess").checked = $("fStocked").checked = $("fAdvisory").checked = false;
+    refresh();
+  }
+  ["species", "zone", "fAccess", "fStocked", "fAdvisory"].forEach((id) => $(id).addEventListener("change", refresh));
+  $("grades").addEventListener("change", refresh);
+  $("zone").addEventListener("change", () => {
+    const z = Number($("zone").value);
+    zoneLayer.eachLayer((ly) => { if (ly.feature.properties.fmz_id === z) map.fitBounds(ly.getBounds(), { padding: [20, 20] }); });
+  });
+  map.on("zoomend", () => {
+    const r = radius();
+    layers.lakes.eachLayer((m) => m.setRadius(r));
+    layers.gems.eachLayer((m) => m.setRadius(r + 4));
+  });
+  document.querySelectorAll("[data-layer]").forEach((box) => {
+    const ly = layers[box.dataset.layer];
+    const apply = () => (box.checked ? ly.addTo(map) : ly.remove());
+    box.addEventListener("change", apply); apply();
+  });
+
+  // ---- search --------------------------------------------------------------
+  $("search").addEventListener("input", () => {
+    const q = $("search").value.trim().toLowerCase();
+    if (q.length < 2) { $("results").innerHTML = ""; return; }
+    const hits = lakes.filter((l) => l.name.toLowerCase().includes(q))
+      .sort((a, b) => (b.name.toLowerCase().startsWith(q) - a.name.toLowerCase().startsWith(q)) || b.score - a.score).slice(0, 12);
+    $("results").innerHTML = hits.length
+      ? hits.map((l) => `<li><button type="button" data-lid="${esc(l.lid)}"><i class="swatch" style="background:${GRADE[l.grade]}"></i>${esc(l.name)}<small>${esc(shortDistrict(l) || "Zone " + (l.fmz ?? "–"))}</small></button></li>`).join("")
+      : '<li style="padding:6px 8px;color:var(--muted)">No waters match that name.</li>';
+  });
+  $("results").addEventListener("click", (e) => {
+    const b = e.target.closest("button[data-lid]"); if (!b) return;
+    const l = byLid.get(b.dataset.lid);
+    map.setView([l.lat, l.lon], Math.max(map.getZoom(), 11));
+    showLake(l); $("results").innerHTML = ""; $("sidebar").classList.remove("open");
+  });
+  const shortDistrict = (l) => (l.district || "").replace(/^(District|County|Regional Municipality|United Counties|City|Municipality) of /, "");
+
+  // ---- detail panels -------------------------------------------------------
+  let highlight;
+  function open(html, latlng) {
+    $("detail").innerHTML = '<button class="close" type="button" aria-label="Close">×</button>' + html;
+    $("detail").classList.add("open"); $("detail").scrollTop = 0;
+    $("detail").querySelector(".close").onclick = close;
+    if (highlight) highlight.remove();
+    highlight = latlng ? L.circleMarker(latlng, { radius: 14, weight: 3, color: "#14232e", fill: false, interactive: false }).addTo(map) : null;
+  }
+  function close() { $("detail").classList.remove("open"); if (highlight) highlight.remove(); history.replaceState(null, "", location.pathname); }
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") close(); });
+
+  const advisoryTable = (fish) => `<table><tr><th>Species</th><th class="num">Meals / month</th><th class="num">Do not eat from</th><th>Cause</th></tr>` +
+    fish.map((f) => `<tr><td><i class="dot" style="background:${mealColour(f[1])}"></i>${esc(SP[f[0]])}</td><td class="num">${f[1] ?? "–"}</td>` +
+      `<td class="num">${f[3] != null ? f[3] + " cm" : "–"}</td><td>${esc(f[4] || "")}</td></tr>`).join("") + "</table>";
+
+  function rulesTable(fmz, speciesIdx) {
+    const rows = (regs[fmz] || []).filter((r) => !speciesIdx || speciesIdx.includes(SP.indexOf(r[0])));
+    if (!rows.length) return "";
+    return `<table><tr><th>Species</th><th>Season</th><th class="num" title="Sport licence / conservation licence">Limit S / C</th></tr>` +
+      rows.map((r) => `<tr><td>${esc(r[0])}</td><td>${esc(r[1] || "–")}</td><td class="num">${r[2] ?? "–"} / ${r[3] ?? "–"}</td></tr>`).join("") + "</table>";
+  }
+
+  function showLake(l) {
+    const where = [l.type, l.district, l.fmz ? "Zone " + l.fmz : null].filter(Boolean).map(esc).join(" · ");
+    const bars = [["Species", 0], ["Stocking", 1], ["Access", 2], ["Eating", 3]].map(([n, i]) =>
+      `<span>${n}</span><span class="track"><span class="fill" style="width:${l.scores[i]}%;display:block"></span></span><span class="v">${l.scores[i]}</span>`).join("");
+    const facts = [
+      [l.area != null ? fmt(l.area) + " ha" : "–", "Surface area"],
+      [l.depth != null ? l.depth + " m" : "–", "Max depth" + (l.thermal ? " · " + l.thermal.toLowerCase() + " water" : "")],
+      [fmt(l.species), "Species recorded"],
+      [l.lastStocked ?? "Never", "Last stocked" + (l.stockEvents ? " · " + fmt(l.stockEvents) + " events" : "")],
+      [fmt(l.access), "Access points" + (l.boats ? " · " + l.boats + " boat launch" + (l.boats > 1 ? "es" : "") : "")],
+      [l.meals != null ? l.meals : "–", "Avg meals / month" + (l.advisorySpecies ? " · " + l.advisorySpecies + " species" : " (no data)")],
+    ].map(([v, k]) => `<div><b>${esc(v)}</b><span>${esc(k)}</span></div>`).join("");
+    let html = `<h3>${esc(l.name)}</h3><div class="sub">${where}</div>
+      <div class="head"><span class="badge ${l.grade}" style="background:${GRADE[l.grade]}">${l.grade}</span>
+      <div><b>Score ${l.score} / 100</b><div class="score">Project ranking, not an official rating</div></div></div>
+      <div class="bars">${bars}</div><h2>At a glance</h2><div class="facts">${facts}</div>`;
+    if (l.gem) html += `<div class="note gem"><b>Hidden gem.</b> Ranked #${l.gem[0]} in its zone for recent stocking with no mapped access point. Nearest mapped access: ${l.gem[1]} km.</div>`;
+    if (l.sport.length) html += `<h2>Sport fish recorded</h2><div class="chips">${l.sport.map((i) => `<span>${esc(SP[i])}</span>`).join("")}</div>`;
+    if (l.stockRecent) html += `<h2>Stocked in the last 10 years</h2><div>${esc(l.stockedSpecies || "")} · ${fmt(l.fishRecent)} fish in ${l.stockRecent} event${l.stockRecent > 1 ? "s" : ""}</div>`;
+    const flags = [];
+    if (l.exceptions) flags.push(`${l.exceptions} lake-specific rule${l.exceptions > 1 ? "s" : ""} override the zone rules`);
+    if (l.sanctuary) flags.push("contains a fish sanctuary (seasonal or year-round closure)");
+    if (l.opportunity) flags.push("has an extended-season opportunity");
+    if (flags.length) html += `<div class="note"><b>Check the regulations:</b> this water ${flags.join("; ")}.</div>`;
+    const rules = l.fmz ? rulesTable(String(l.fmz), l.sport) : "";
+    if (rules) html += `<h2>Zone ${l.fmz} seasons and limits</h2>${rules}`;
+    const adv = advByLid.get(l.lid);
+    if (adv) html += adv.map((a) => `<h2>Eating advice · ${esc(a.name)}</h2>${advisoryTable(a.fish)}`).join("");
+    html += `<p class="fine">Waterbody ID ${esc(l.lid)}. "Recorded" means found in at least one survey; a missing species is not proof of absence. Always confirm with the official regulations and the Guide to Eating Ontario Fish.</p>`;
+    open(html, [l.lat, l.lon]);
+    history.replaceState(null, "", "#lake=" + l.lid);
+  }
+
+  function showAdvisory(a) {
+    const lake = a.lid && byLid.get(a.lid);
+    open(`<h3>${esc(a.name)}</h3><div class="sub">Eating advisory location${a.fmz ? " · Zone " + a.fmz : ""}</div>
+      ${advisoryTable(a.fish)}
+      <p class="fine">Average advised meals a month across fish sizes, general population. Advice is stricter for larger fish and for children and people who may become pregnant.</p>
+      ${lake ? `<p><button type="button" id="toLake" style="border:1px solid var(--line);background:#fff;border-radius:6px;padding:6px 10px;cursor:pointer">Open the report card for ${esc(lake.name)}</button></p>` : ""}`, [a.lat, a.lon]);
+    if (lake) $("toLake").onclick = () => showLake(lake);
+  }
+
+  function showZone(p) {
+    const n = lakes.filter((l) => l.fmz === p.fmz_id).length;
+    open(`<h3>Fisheries Management Zone ${p.fmz_id}</h3><div class="sub">${fmt(n)} waters on this map</div>
+      <div class="facts"><div><b>${fmt(p.species_richness)}</b><span>Species recorded</span></div>
+      <div><b>${fmt(p.surveyed_waters)}</b><span>Waters surveyed</span></div></div>
+      ${p.top_5_species ? `<h2>Most widespread species</h2><div>${esc(p.top_5_species)}</div>` : ""}
+      <h2>Seasons and limits</h2>${rulesTable(String(p.fmz_id)) || "<div>No zone-wide rules in the data.</div>"}
+      <p><button type="button" id="zoneFilter" style="border:1px solid var(--line);background:#fff;border-radius:6px;padding:6px 10px;cursor:pointer">Show only Zone ${p.fmz_id} waters</button></p>
+      <p class="fine">S = sport licence limit, C = conservation licence limit. Zone-wide rules only; individual waters can differ.</p>`);
+    $("zoneFilter").onclick = () => { $("zone").value = p.fmz_id; $("zone").dispatchEvent(new Event("change")); };
+  }
+
+  $("toggle").onclick = () => { const o = $("sidebar").classList.toggle("open"); $("toggle").setAttribute("aria-expanded", o); };
+  map.on("click", () => $("sidebar").classList.remove("open"));
+
+  refresh();
+  $("loading").remove();
+  const m = location.hash.match(/^#lake=([\d-]+)$/);
+  if (m && byLid.has(m[1])) { const l = byLid.get(m[1]); map.setView([l.lat, l.lon], 11); showLake(l); }
+})();
+</script>
+</body>
+</html>

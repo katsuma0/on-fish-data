@@ -25,6 +25,10 @@ schema and exports tidy tables for Tableau Public.
 | **Export** | 9 CSVs for Tableau Public, rebuilt monthly by GitHub Actions |
 | **Verify** | 154 pytest checks on transforms, pagination, row counts and exports |
 
+## Interactive map
+
+**[katsuma0.github.io/on-fish-data](https://katsuma0.github.io/on-fish-data/)** - every graded water, hidden gems, access points, eating advisories and fishing zones on one Leaflet map, served by GitHub Pages from [`docs/`](docs/index.html). Rebuild its data with `make map`.
+
 ## Dashboards
 
 Tableau Public links (placeholders until published; build specs are in [`tableau/`](tableau/README.md)):
@@ -110,6 +114,7 @@ transform and 3 minutes for the load. Raw data is about 700 MB and is not commit
 | `make transform` | Clean and normalise to `data/processed` |
 | `make load` | Transform, then build the star schema |
 | `make export` | Write the Tableau CSVs to `exports/` |
+| `make map` | Rebuild the web map data in `docs/map/data/` |
 | `make quality` | Regenerate `docs/data_quality.md` |
 | `make test` | Run pytest |
 | `make queries` | Run every query in `queries/` |
